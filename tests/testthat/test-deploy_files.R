@@ -92,7 +92,7 @@ test_that("manifest file checksums match the source tree", {
   skip_if_not(all(file.exists(paths)), "manifest lists files outside this checkout")
 
   actual <- unname(tools::md5sum(paths))
-  expected <- vapply(manifest$files, function(x) x$checksum, character(1))
+  expected <- unname(vapply(manifest$files, function(x) x$checksum, character(1)))
   expect_identical(actual, expected)
 })
 
