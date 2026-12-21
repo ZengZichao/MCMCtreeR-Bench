@@ -34,3 +34,9 @@ The application hashes the tree, calibration nodes, ages, distributions and
 advanced parameters after each estimation run. If any of those business inputs
 changes, the result is marked stale and export buttons are disabled until the
 estimation is rerun. Language and theme changes do not invalidate results.
+
+## Related pages
+
+- [Module A: priors](module-a.md)
+- [Module B: time tree](module-b.md)
+- [Troubleshooting](troubleshooting.md)

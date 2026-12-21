@@ -10,6 +10,7 @@ Download your outputs before you close the page.
 ## Local use
 
 ```r
+install.packages("remotes")
 remotes::install_github(
   "PuttickMacroevolution/MCMCtreeR@2330e7a9916c3929513ee217d3854be993965f6b",
   build_vignettes = FALSE
@@ -46,3 +47,10 @@ The server does not preserve files between sessions. Download the `.tre` file,
 the distribution figure and any time-tree figure before closing the page. The
 `.tre` text is also visible in a read-only block and can be copied manually if a
 download is blocked.
+
+## Related pages
+
+- [Installation](installation.md)
+- [Module A: priors](module-a.md)
+- [Module B: time tree](module-b.md)
+- [Export](export.md)

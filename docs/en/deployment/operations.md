@@ -50,3 +50,9 @@ and 8 CPU on higher plans. If the application needs SSO, data-source
 authentication, custom domains or an SLA, move to a paid Connect Cloud plan or a
 managed Posit Connect installation. Keep the repository commit, `renv.lock`,
 `manifest.json` and the pinned upstream commit when migrating.
+
+## Related pages
+
+- [Connect Cloud deployment](connect-cloud.md)
+- [Privacy](../about/privacy.md)
+- [Local deployment](local.md)

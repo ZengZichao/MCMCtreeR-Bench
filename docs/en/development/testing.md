@@ -36,10 +36,25 @@ marks the result stale. A second smoke test loads a FigTree source into Module B
 
 `test-docs_parity.R` checks that `docs/en` and `docs/zh` contain the same paths,
 the same heading counts, identical code fences, resolvable internal links, and
-no placeholder text. `mkdocs build --strict` is the second gate.
+no placeholder text. `mkdocs build --strict` is the second gate. Run the same
+build as CI with the pinned toolchain:
+
+```bash
+pip install -r docs/requirements.txt
+mkdocs build --strict
+```
+
+The documentation workflow builds pull requests and deploys pushes to `main` on
+GitHub Pages. See [Documentation system](documentation.md) for editing rules.
 
 ## Browser matrix
 
 Before a release, test Chrome, Safari and Firefox, light and dark modes, Chinese
 and English, and two concurrent incognito sessions. Confirm that uploads do not
 cross sessions and that downloads use ASCII names.
+
+## Related pages
+
+- [Contributing](contributing.md)
+- [Documentation system](documentation.md)
+- [Architecture](architecture.md)

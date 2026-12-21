@@ -3,7 +3,8 @@
 ## 界面许可
 
 MCMCtreeR Bench 采用 GPL-2.0-or-later。Copyright (C) 2026 Zichao Zeng。完整 GPL-2
-文本见仓库 `LICENSE` 文件。
+文本见仓库 [LICENSE](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/LICENSE)
+文件。
 
 ## 上游许可
 

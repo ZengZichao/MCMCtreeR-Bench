@@ -58,3 +58,9 @@ The GUI stores user overrides only. Empty advanced fields are omitted from the
 upstream call. Every emitted argument name is checked against
 `formals(MCMC.tree.plot)` by the test suite, so a misspelled argument cannot be
 silently swallowed by the function's `...`.
+
+## Related pages
+
+- [Module A: priors](../user-guide/module-a.md)
+- [Module B: time tree](../user-guide/module-b.md)
+- [Glossary](glossary.md)

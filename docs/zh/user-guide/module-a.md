@@ -62,3 +62,10 @@ PDF/PNG/SVG 分布图。若上次运行后输入发生变化，导出会被禁�
 `.tre` 文本以 tips 数与一个 `1` 开头，随后是 MCMCtree 格式的树和
 `//end of file`。每个标定以带引号的节点标签出现，例如
 `'L(1.5,50,0.001,1e-300)'`、`'U(1.2,0.025)'` 或 `'=0.4'`。
+
+## 相关页面
+
+- [参数参考](../reference/parameters.md)
+- [导出](export.md)
+- [模块 B：时间树可视化](module-b.md)
+- [故障排查](troubleshooting.md)

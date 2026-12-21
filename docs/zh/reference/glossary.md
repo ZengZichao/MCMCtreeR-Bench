@@ -22,3 +22,9 @@
 - `pL`、`pR` 与 `pU` 是 MCMCtree 标签中的尾概率。
 - `node_1`、`node_2` 是上游参数矩阵的行名；界面在自己的表格中把它们映射回 ape
   节点编号。
+
+## 相关页面
+
+- [模块 A：先验标定](../user-guide/module-a.md)
+- [模块 B：时间树可视化](../user-guide/module-b.md)
+- [参数参考](parameters.md)

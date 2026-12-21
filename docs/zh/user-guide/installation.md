@@ -12,6 +12,9 @@
 `MCMCtreeR` 已从 CRAN 归档。请安装 MCMCtreeR Bench 测试所用的官方 GitHub commit：
 
 ```r
+# 如未安装，先安装一次
+install.packages("remotes")
+
 remotes::install_github(
   "PuttickMacroevolution/MCMCtreeR@2330e7a9916c3929513ee217d3854be993965f6b",
   build_vignettes = FALSE,
@@ -36,6 +39,8 @@ mcmctreer::run_app()
 从源码目录运行时：
 
 ```r
+# 如未安装，先安装包开发工具
+install.packages("pkgload")
 pkgload::load_all()
 mcmctreer::run_app()
 ```
@@ -48,8 +53,9 @@ mcmctreer::run_app()
 renv::restore()
 ```
 
-锁文件记录的上游 `MCMCtreeR` commit 必须与 `DESCRIPTION` 的 `Remotes` 一致。
-只有在能访问 GitHub 的环境中才重新生成锁文件。
+锁文件记录了 R 4.6.1，且上游 `MCMCtreeR` commit 与 `DESCRIPTION` 的 `Remotes`
+一致。请使用与锁文件兼容的 R 版本，并且仅在能访问 GitHub 的环境中重新生成锁
+文件。
 
 ## 为什么 install.packages() 会失败
 
@@ -67,3 +73,9 @@ renv::restore()
   `grDevices::svg()`。若平台无法编译，请安装二进制包。
 - **无法访问 GitHub**：从本地源码安装并手动记录 commit；不要把 CRAN URL 写进
   `renv.lock`。
+
+## 相关页面
+
+- [快速开始](quickstart.md)
+- [故障排查](troubleshooting.md)
+- [本地部署](../deployment/local.md)

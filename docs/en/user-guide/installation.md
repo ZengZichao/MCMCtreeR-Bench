@@ -15,6 +15,9 @@
 MCMCtreeR Bench is tested against:
 
 ```r
+# Install once if needed
+install.packages("remotes")
+
 remotes::install_github(
   "PuttickMacroevolution/MCMCtreeR@2330e7a9916c3929513ee217d3854be993965f6b",
   build_vignettes = FALSE,
@@ -39,6 +42,8 @@ mcmctreer::run_app()
 From a source checkout, run:
 
 ```r
+# Install package development tooling once if needed
+install.packages("pkgload")
 pkgload::load_all()
 mcmctreer::run_app()
 ```
@@ -51,8 +56,9 @@ When `renv.lock` is present, restore the recorded library before starting:
 renv::restore()
 ```
 
-The lock file records the same upstream `MCMCtreeR` commit as `DESCRIPTION`'s
-`Remotes` field. Regenerate it only in an environment that can reach GitHub.
+The lock file records R 4.6.1 and the same upstream `MCMCtreeR` commit as
+`DESCRIPTION`'s `Remotes` field. Use an R version compatible with the lock file
+and regenerate it only in an environment that can reach GitHub.
 
 ## Why install.packages() fails
 
@@ -72,3 +78,9 @@ mirror instead. The GUI never installs packages at runtime.
   available. Install binary packages if your platform cannot compile them.
 - **GitHub is unreachable**: install from a local checkout and record the commit
   manually; do not substitute a CRAN URL in `renv.lock`.
+
+## Related pages
+
+- [Quick start](quickstart.md)
+- [Troubleshooting](troubleshooting.md)
+- [Local deployment](../deployment/local.md)

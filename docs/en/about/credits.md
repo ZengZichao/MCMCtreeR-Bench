@@ -20,7 +20,7 @@ against commit `2330e7a9916c3929513ee217d3854be993965f6b`.
 
 The original package is distributed under GPL (>= 2). Its data objects
 `apeData` and `MCMCtree.output` are used by the example workflow and remain
-under the upstream licence.
+under the upstream license.
 
 ## Disclaimer
 

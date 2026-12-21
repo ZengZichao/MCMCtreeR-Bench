@@ -57,3 +57,9 @@ The GUI does not modify `MCMCtreeR`. It calls one `estimateXxx()` per node
 instead of `MCMCtreePhy()`, rebuilds a full-length node-label vector to avoid
 label recycling, supplies a placeholder chain where the upstream distribution
 guard incorrectly requires one, and controls graphics devices for every export.
+
+## Related pages
+
+- [Testing](testing.md)
+- [Contributing](contributing.md)
+- [Documentation system](documentation.md)

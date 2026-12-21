@@ -71,3 +71,10 @@ is disabled when the inputs changed after the last run.
 The `.tre` text starts with the tip count and a `1`, followed by the tree in
 MCMCtree format and `//end of file`. Each calibration appears as a quoted node
 label such as `'L(1.5,50,0.001,1e-300)'`, `'U(1.2,0.025)'` or `'=0.4'`.
+
+## Related pages
+
+- [Parameter reference](../reference/parameters.md)
+- [Export](export.md)
+- [Module B: time tree](module-b.md)
+- [Troubleshooting](troubleshooting.md)

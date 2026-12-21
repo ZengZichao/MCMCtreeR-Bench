@@ -24,6 +24,9 @@ An object returned by \code{shiny::shinyApp()}, or the value returned by
 The application requires the \pkg{MCMCtreeR} package. See the README for the
 pinned upstream installation command.
 }
+\seealso{
+Project documentation: \url{https://zengzichao.github.io/MCMCtreeR-Bench/}
+}
 \examples{
 \dontrun{
 mcmctreer::run_app()

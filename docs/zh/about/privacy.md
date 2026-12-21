@@ -23,5 +23,6 @@ tips 列表或用户路径。展示给用户的错误信息会把临时路径替
 
 ## 联系方式
 
-隐私问题：<zengzichao@sjtu.edu.cn>。安全问题请按 `SECURITY.md` 私下报告，不要
-公开发布。
+隐私问题：<zengzichao@sjtu.edu.cn>。安全问题请按
+[安全策略](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/SECURITY.zh-CN.md)
+私下报告，不要公开发布。

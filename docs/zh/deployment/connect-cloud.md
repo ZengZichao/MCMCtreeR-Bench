@@ -87,3 +87,9 @@ files <- rsconnect::listDeploymentFiles(".")
 length(files)
 sum(file.info(files)$size) / 1024^2
 ```
+
+## 相关页面
+
+- [运维](operations.md)
+- [本地部署](local.md)
+- [安全策略](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/SECURITY.zh-CN.md)

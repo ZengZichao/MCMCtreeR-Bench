@@ -22,3 +22,9 @@
 - `pL`, `pR` and `pU` are tail probabilities in MCMCtree labels.
 - `node_1`, `node_2` are row names in upstream parameter matrices; the GUI maps
   them back to ape node numbers in its own tables.
+
+## Related pages
+
+- [Module A: priors](../user-guide/module-a.md)
+- [Module B: time tree](../user-guide/module-b.md)
+- [Parameter reference](parameters.md)

@@ -28,5 +28,6 @@ only the hosting layer differs.
 
 ## Contact
 
-Privacy questions: <zengzichao@sjtu.edu.cn>. Security reports should follow
-`SECURITY.md` and should not be posted publicly.
+Privacy questions: <zengzichao@sjtu.edu.cn>. Security reports should follow the
+[Security Policy](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/SECURITY.md)
+and should not be posted publicly.

@@ -53,3 +53,9 @@ the single shared worker responsive.
 PDF is always white-background. PNG uses `ragg` when available and falls back to
 Cairo; SVG uses `svglite` when available and falls back to Cairo SVG. Every
 device is closed on error and zero-byte files are rejected.
+
+## Related pages
+
+- [Parameter reference](../reference/parameters.md)
+- [Export](export.md)
+- [Troubleshooting](troubleshooting.md)

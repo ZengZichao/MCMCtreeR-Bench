@@ -8,6 +8,9 @@
 rsconnect/
 .DS_Store
 site/
+.venv/
+.venv-docs/
+__pycache__/
 renv/library/
 renv/staging/
 renv/python/

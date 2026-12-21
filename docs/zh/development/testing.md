@@ -35,8 +35,23 @@ testthat::test_local()
 
 `test-docs_parity.R` 检查 `docs/en` 与 `docs/zh` 路径一致、标题数量一致、代码围栏
 一致、内部链接可解析，且没有占位文本。`mkdocs build --strict` 是第二道门禁。
+使用固定工具链运行与 CI 相同的构建：
+
+```bash
+pip install -r docs/requirements.txt
+mkdocs build --strict
+```
+
+文档工作流会构建每个合并请求，并将 `main` 的推送部署到 GitHub Pages。编辑规则
+见[文档维护](documentation.md)。
 
 ## 浏览器矩阵
 
 发布前测试 Chrome、Safari 与 Firefox，亮色与暗色，中文与英文，以及两个并发无痕
 会话。确认上传不串会话，下载使用 ASCII 文件名。
+
+## 相关页面
+
+- [贡献指南](contributing.md)
+- [文档维护](documentation.md)
+- [架构](architecture.md)

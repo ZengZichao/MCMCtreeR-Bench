@@ -33,5 +33,6 @@
 }
 ```
 
-同样的两条条目可通过 `citation("mcmctreer")` 与 `CITATION.cff` 获取。0.1.0
-尚未为界面申请 DOI。
+同样的两条条目可通过 `citation("mcmctreer")` 与
+[CITATION.cff](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/CITATION.cff)
+获取。0.1.0 尚未为界面申请 DOI。

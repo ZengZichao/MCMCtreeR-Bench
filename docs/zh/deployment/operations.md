@@ -45,3 +45,9 @@ Connect Cloud 每个应用运行在单实例上，更高计划最多 32 GB 内�
 应用需要 SSO、数据源认证、自定义域名或 SLA，请迁移到付费 Connect Cloud 计划
 或自托管 Posit Connect。迁移时保留仓库 commit、`renv.lock`、`manifest.json`
 与固定的上游 commit。
+
+## 相关页面
+
+- [Connect Cloud 部署](connect-cloud.md)
+- [隐私](../about/privacy.md)
+- [本地部署](local.md)

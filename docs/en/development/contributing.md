@@ -5,6 +5,7 @@
 Install the pinned upstream package, then load this package from source:
 
 ```r
+install.packages(c("remotes", "pkgload", "testthat"))
 remotes::install_github(
   "PuttickMacroevolution/MCMCtreeR@2330e7a9916c3929513ee217d3854be993965f6b",
   build_vignettes = FALSE
@@ -30,6 +31,19 @@ testthat::test_local()
 Run `R CMD check --no-manual` before proposing a release. Lint warnings are
 informational and should not block correctness fixes.
 
+## Documentation build
+
+Install the pinned documentation toolchain and run the strict build before
+opening a pull request:
+
+```bash
+pip install -r docs/requirements.txt
+mkdocs build --strict
+```
+
+See [Documentation system](documentation.md) for the page map, editing rules and
+release checks.
+
 ## Bilingual documentation
 
 Every user-facing change needs an English and a Chinese update in the same pull
@@ -40,5 +54,6 @@ avoid local paths or tokens.
 ## Security
 
 Do not commit `.Renviron`, `~/.rsconnect`, deployment tokens or uploaded data.
-Report vulnerabilities privately according to `SECURITY.md`. Do not open a
-public issue containing a working exploit.
+Report vulnerabilities privately according to the
+[Security Policy](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/SECURITY.md).
+Do not open a public issue containing a working exploit.

@@ -50,3 +50,9 @@ set_a(a)
 本界面不修改 `MCMCtreeR`。它逐节点调用 `estimateXxx()` 而不是 `MCMCtreePhy()`，
 重建完整长度的 node label 向量以避免标签复制，在上游分布图守卫错误地要求 chain
 时提供占位 chain，并为每次导出自行控制图形设备。
+
+## 相关页面
+
+- [测试](testing.md)
+- [贡献指南](contributing.md)
+- [文档维护](documentation.md)

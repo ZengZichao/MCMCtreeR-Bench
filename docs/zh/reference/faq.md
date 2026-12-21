@@ -30,3 +30,9 @@
 
 请同时引用图形界面软件条目与原始 MCMCtreeR 论文。两条 BibTeX 均见 README 与
 引用页面。上游 DOI 为 `10.1093/bioinformatics/btz554`。
+
+## 相关页面
+
+- [快速开始](../user-guide/quickstart.md)
+- [隐私](../about/privacy.md)
+- [引用](../about/citation.md)

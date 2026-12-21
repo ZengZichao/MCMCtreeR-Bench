@@ -35,4 +35,5 @@ approach, also cite the original paper:
 ```
 
 The same two entries are available through `citation("mcmctreer")` and in
-`CITATION.cff`. No DOI has been minted for the GUI in version 0.1.0.
+[CITATION.cff](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/CITATION.cff).
+No DOI has been minted for the GUI in version 0.1.0.

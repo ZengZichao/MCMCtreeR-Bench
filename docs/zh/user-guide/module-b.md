@@ -46,3 +46,9 @@ MrBayes 上传必须恰好包含一个以字面量 `.con.tre` 结尾的文件，
 PDF 始终为白底。PNG 优先使用 `ragg`，不可用时退回 Cairo；SVG 优先使用
 `svglite`，不可用时退回 Cairo SVG。所有图形设备在异常路径上也会关闭，0 字节
 文件会被拒绝。
+
+## 相关页面
+
+- [参数参考](../reference/parameters.md)
+- [导出](export.md)
+- [故障排查](troubleshooting.md)

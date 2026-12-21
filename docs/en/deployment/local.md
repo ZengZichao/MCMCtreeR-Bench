@@ -3,6 +3,7 @@
 ## Install dependencies
 
 ```r
+install.packages("remotes")
 remotes::install_github(
   "PuttickMacroevolution/MCMCtreeR@2330e7a9916c3929513ee217d3854be993965f6b",
   build_vignettes = FALSE
@@ -28,6 +29,7 @@ mcmctreer::run_app()
 ## Run the tests
 
 ```r
+install.packages(c("pkgload", "testthat"))
 pkgload::load_all()
 testthat::test_local()
 ```
@@ -45,3 +47,9 @@ shiny::runApp(".", port = 7788, launch.browser = FALSE)
 This sources the root `app.R`, loads the package through `pkgload`, enables the
 production options and launches the same server used on Posit Connect Cloud. Check the
 first screen, the example workflow, uploads and downloads before deploying.
+
+## Related pages
+
+- [Installation](../user-guide/installation.md)
+- [Connect Cloud deployment](connect-cloud.md)
+- [Testing](../development/testing.md)

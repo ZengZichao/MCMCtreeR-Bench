@@ -9,6 +9,7 @@
 ## 本地使用
 
 ```r
+install.packages("remotes")
 remotes::install_github(
   "PuttickMacroevolution/MCMCtreeR@2330e7a9916c3929513ee217d3854be993965f6b",
   build_vignettes = FALSE
@@ -40,3 +41,10 @@ mcmctreer::run_app()
 服务器不会在会话之间保留文件。请在关闭页面之前下载 `.tre` 文件、分布图和
 时间树图。`.tre` 文本也会显示在只读文本块中；如果下载被浏览器阻止，可手动
 复制。
+
+## 相关页面
+
+- [安装](installation.md)
+- [模块 A：先验标定](module-a.md)
+- [模块 B：时间树可视化](module-b.md)
+- [导出](export.md)

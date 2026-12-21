@@ -62,4 +62,11 @@
 
 Open a GitHub issue with the exact input type, the node numbers, the error text
 and whether the problem reproduces with the bundled example. Do not include
-sensitive data. Security issues should follow `SECURITY.md`.
+sensitive data. Security issues should follow the
+[Security Policy](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/SECURITY.md).
+
+## Related pages
+
+- [FAQ](../reference/faq.md)
+- [Privacy](../about/privacy.md)
+- [Module B: time tree](module-b.md)

@@ -2,6 +2,9 @@ site_name: MCMCtreeR Bench
 site_description: Bilingual Shiny application for MCMCtree priors and time-tree visualisation
 site_author: Zichao Zeng
 site_url: https://zengzichao.github.io/MCMCtreeR-Bench/
+repo_url: https://github.com/ZengZichao/MCMCtreeR-Bench
+repo_name: ZengZichao/MCMCtreeR-Bench
+edit_uri: edit/main/docs/
 copyright: Copyright (C) 2026 Zichao Zeng. GPL-2.0-or-later.
 
 docs_dir: docs
@@ -11,8 +14,14 @@ theme:
   language: en
   features:
     - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - navigation.tracking
     - content.code.copy
     - content.tabs.link
+    - content.action.edit
+    - search.highlight
+    - search.suggest
   palette:
     - scheme: default
       toggle:
@@ -22,6 +31,18 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ZengZichao
+      name: GitHub
+    - icon: fontawesome/brands/orcid
+      link: https://orcid.org/0000-0001-6553-970X
+      name: ORCID
+    - icon: fontawesome/solid/envelope
+      link: mailto:zengzichao@sjtu.edu.cn
+      name: Email
 
 plugins:
   - i18n:
@@ -34,6 +55,33 @@ plugins:
         - locale: zh
           name: 中文
           build: true
+          nav_translations:
+            Home: 首页
+            User guide: 用户指南
+            Installation: 安装
+            Quick start: 快速开始
+            Module A: 模块 A
+            Module B: 模块 B
+            Export: 导出
+            Troubleshooting: 故障排查
+            Reference: 参考
+            Parameters: 参数参考
+            FAQ: 常见问题
+            Glossary: 术语表
+            Deployment: 部署
+            Local: 本地部署
+            Connect Cloud: Connect Cloud 部署
+            Operations: 运维
+            Development: 开发
+            Architecture: 架构
+            Testing: 测试
+            Contributing: 贡献指南
+            Documentation: 文档维护
+            About: 关于
+            Credits: 致谢
+            License: 许可
+            Privacy: 隐私
+            Citation: 引用
 
 nav:
   - Home: index.md
@@ -55,6 +103,7 @@ nav:
   - Development:
       - Architecture: development/architecture.md
       - Testing: development/testing.md
+      - Documentation: development/documentation.md
       - Contributing: development/contributing.md
   - About:
       - Credits: about/credits.md

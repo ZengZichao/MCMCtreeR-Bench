@@ -47,4 +47,12 @@
 ## 获取帮助
 
 提交 GitHub Issue 时请附上输入类型、节点编号、完整错误文本，以及问题能否用
-内置示例复现。请勿附上敏感数据。安全问题请按 `SECURITY.md` 私下报告。
+内置示例复现。请勿附上敏感数据。安全问题请按
+[安全策略](https://github.com/ZengZichao/MCMCtreeR-Bench/blob/main/SECURITY.zh-CN.md)
+私下报告。
+
+## 相关页面
+
+- [常见问题](../reference/faq.md)
+- [隐私](../about/privacy.md)
+- [模块 B：时间树可视化](module-b.md)

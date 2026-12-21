@@ -37,3 +37,9 @@ has not been validated for this release.
 Cite the GUI software and the original MCMCtreeR paper. Both BibTeX entries are
 in the README and in the Citation page. The upstream DOI is
 `10.1093/bioinformatics/btz554`.
+
+## Related pages
+
+- [Quick start](../user-guide/quickstart.md)
+- [Privacy](../about/privacy.md)
+- [Citation](../about/citation.md)
