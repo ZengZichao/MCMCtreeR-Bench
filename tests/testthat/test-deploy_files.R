@@ -80,6 +80,22 @@ test_that("CITATION files are consistent with DESCRIPTION", {
   expect_true(grepl(UPSTREAM$doi, cff, fixed = TRUE))
 })
 
+test_that("manifest file checksums match the source tree", {
+  root <- testthat::test_path("..", "..")
+  manifest_path <- file.path(root, "manifest.json")
+  skip_if_not(file.exists(manifest_path), "manifest.json is only present in the source tree")
+  skip_if_not_installed("jsonlite")
+
+  manifest <- jsonlite::fromJSON(manifest_path, simplifyVector = FALSE)
+  listed <- names(manifest$files)
+  paths <- file.path(root, listed)
+  skip_if_not(all(file.exists(paths)), "manifest lists files outside this checkout")
+
+  actual <- unname(tools::md5sum(paths))
+  expected <- vapply(manifest$files, function(x) x$checksum, character(1))
+  expect_identical(actual, expected)
+})
+
 test_that("renv lock and manifest pin the upstream commit", {
   root <- testthat::test_path("..", "..")
   lock_path <- file.path(root, "renv.lock")
